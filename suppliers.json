@@ -1,0 +1,766 @@
+[
+  {
+    "id": "unitera",
+    "name": "UnitE.R.A / ООО ПК «Тройка Групп»",
+    "country": "Россия",
+    "location": "Туймазы, Республика Башкортостан",
+    "types": [
+      "коммерческие здания",
+      "вахтовые городки"
+    ],
+    "website": "https://unitera-t.ru/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+7 (927) 337-23-33",
+        "source": "https://unitera-t.ru/",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "E-mail",
+        "value": "info@unitera-t.ru",
+        "source": "https://unitera-t.ru/",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет собственный завод в Туймазах.",
+      "Заявленная мощность: 20 000 м² зданий в год."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://unitera-t.ru/"
+      }
+    ]
+  },
+  {
+    "id": "rosmodul",
+    "name": "РосМодуль",
+    "country": "Россия",
+    "location": "Ленинградская область, Горелово",
+    "types": [
+      "блок-контейнеры",
+      "коммерческие здания"
+    ],
+    "website": "https://www.ros-modul.ru/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+7 (812) 425-19-22",
+        "source": "https://www.ros-modul.ru/contacts/",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "E-mail",
+        "value": "info@ros-modul.ru",
+        "source": "https://www.ros-modul.ru/contacts/",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт указывает 10–20 дней для стандартных решений.",
+      "Есть сборно-разборные, санитарные, северные и технические модули."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://www.ros-modul.ru/contacts/"
+      }
+    ]
+  },
+  {
+    "id": "kuzbassmodul",
+    "name": "Кузбасс Модуль / ООО «Диалог Строй»",
+    "country": "Россия",
+    "location": "Новокузнецк, Кемеровская область",
+    "types": [
+      "жилые модули",
+      "коммерческие здания"
+    ],
+    "website": "https://www.kuzbassmodul.ru/kontakty",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+7 (3843) 583-133",
+        "source": "https://www.kuzbassmodul.ru/kontakty",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "Телефон",
+        "value": "+7 (961) 866-31-33",
+        "source": "https://www.kuzbassmodul.ru/kontakty",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "E-mail",
+        "value": "info@kuzbassmodul.ru",
+        "source": "https://www.kuzbassmodul.ru/kontakty",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт указывает проектирование и строительство для жизни и бизнеса.",
+      "Опубликованы ОГРН, ИНН, адрес и e-mail."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://www.kuzbassmodul.ru/kontakty"
+      }
+    ]
+  },
+  {
+    "id": "atlas",
+    "name": "Атлас / ООО «Атлас»",
+    "country": "Россия",
+    "location": "д. Болгуры, Удмуртская Республика",
+    "types": [
+      "вахтовые городки",
+      "блок-контейнеры",
+      "коммерческие здания"
+    ],
+    "website": "https://atlas-zmz.ru/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+7 (912) 875-22-22",
+        "source": "https://atlas-zmz.ru/kontakty/",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "E-mail",
+        "value": "info@atlas-zmz.ru",
+        "source": "https://atlas-zmz.ru/kontakty/",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет поставку по России и СНГ.",
+      "Указаны общежития, вахтовые поселки, столовые и административные комплексы до 3 этажей."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://atlas-zmz.ru/kontakty/"
+      }
+    ]
+  },
+  {
+    "id": "tbs",
+    "name": "ТБС",
+    "country": "Россия",
+    "location": "Краснодар / Белореченский район",
+    "types": [
+      "коммерческие здания",
+      "вахтовые городки"
+    ],
+    "website": "https://tbs.ru/kontakty",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "8 (800) 234-10-78",
+        "source": "https://tbs.ru/kontakty"
+      },
+      {
+        "kind": "Телефон",
+        "value": "8 (988) 386-13-17",
+        "source": "https://tbs.ru/kontakty"
+      },
+      {
+        "kind": "E-mail",
+        "value": "sales@tbs.ru",
+        "source": "https://tbs.ru/kontakty"
+      },
+      {
+        "kind": "E-mail",
+        "value": "snab@tbs.ru",
+        "source": "https://tbs.ru/kontakty"
+      }
+    ],
+    "claims": [
+      "Сайт разделяет отдел продаж и снабжения/логистики."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": []
+  },
+  {
+    "id": "umdhouse",
+    "name": "UMDHOUSE",
+    "country": "Китай",
+    "location": "Чжанчжоу, Фуцзянь",
+    "types": [
+      "жилые модули",
+      "блок-контейнеры"
+    ],
+    "website": "https://www.umdhouse.com/ru/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 181 5015 4395",
+        "source": "https://umdhouse.com/u_file/2411/19/file/UMDExpandablehousecustomform.pdf#page=6",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "E-mail",
+        "value": "umd1@umdhouse.com",
+        "source": "https://umdhouse.com/u_file/2411/19/file/UMDExpandablehousecustomform.pdf#page=6",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет производство модульных и контейнерных домов.",
+      "Указаны расширяемые дома, контейнерные дома, офисы и санитарные модули."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://umdhouse.com/u_file/2411/19/file/UMDExpandablehousecustomform.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "gs-jinlinjia",
+    "name": "GS Modular Construction / Jinlinjia",
+    "country": "Китай",
+    "location": "Сянтань, Хунань",
+    "types": [
+      "жилые модули",
+      "коммерческие здания"
+    ],
+    "website": "https://gsmodularconstruction.com/ru/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 16625101896",
+        "source": "https://gsmodularconstruction.com/ru/",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "WhatsApp",
+        "value": "+86 15802519867",
+        "source": "https://gsmodularconstruction.com/ru/",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет стальные модульные здания и экспорт в 12 стран и регионов."
+    ],
+    "identityNote": "Бренды используют разные сайты, контакты и заявленные производственные площадки. Связь между юрлицами требует проверки.",
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://gsmodularconstruction.com/ru/"
+      }
+    ]
+  },
+  {
+    "id": "zl-jianfa",
+    "name": "ZL Jianfa / Zhonglian Steel Supply",
+    "country": "Китай",
+    "location": "Цзинань, Шаньдун",
+    "types": [
+      "жилые модули",
+      "блок-контейнеры",
+      "коммерческие здания"
+    ],
+    "website": "https://zljianfa.com/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 133 3515 9904",
+        "source": "https://zljianfa.com/contact/",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет производство и экспорт в более чем 50 стран.",
+      "Заявленные сроки: 15–30 рабочих дней для стандартных моделей.",
+      "На открытой странице не найдено упоминания представительства в РФ; требуется дополнительная проверка."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://zljianfa.com/contact/"
+      }
+    ]
+  },
+  {
+    "id": "gs-guangsha",
+    "name": "GS Modular / Guangdong Oriental Guangsha",
+    "country": "Китай",
+    "location": "Фошань, Гуандун",
+    "types": [
+      "жилые модули",
+      "коммерческие здания"
+    ],
+    "website": "https://gsmodular.com/",
+    "contacts": [
+      {
+        "kind": "E-mail",
+        "value": "info@gsmodular.com",
+        "source": "https://gsmodular.com/",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "WhatsApp",
+        "value": "+86 13702926570",
+        "source": "https://gsmodular.com/",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет производство тяжёлых стальных модульных зданий.",
+      "Указаны жилые, гостиничные, образовательные и общественные объекты.",
+      "На открытой странице не найдено упоминания представительства в РФ; требуется дополнительная проверка."
+    ],
+    "identityNote": "Бренды используют разные сайты, контакты и заявленные производственные площадки. Связь между юрлицами требует проверки.",
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://gsmodular.com/"
+      }
+    ]
+  },
+  {
+    "id": "primehome",
+    "name": "PrimeHome",
+    "country": "Китай",
+    "location": "Сучжоу, Цзянсу",
+    "types": [
+      "жилые модули",
+      "блок-контейнеры"
+    ],
+    "website": "https://www.szprimehometech.com/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 185 5000 5262",
+        "source": "https://www.szprimehometech.com/catalog/china-eco-friendly-prefab-homes-manufacturers-factory/",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "WhatsApp",
+        "value": "+86 185 5000 5262",
+        "source": "https://www.szprimehometech.com/catalog/china-eco-friendly-prefab-homes-manufacturers-factory/",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт указывает производителя сборных, расширяемых, складных и flat-pack домов.",
+      "На открытой странице не найдено упоминания представительства в РФ; требуется дополнительная проверка."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://www.szprimehometech.com/catalog/china-eco-friendly-prefab-homes-manufacturers-factory/"
+      }
+    ]
+  },
+  {
+    "id": "zt-modular",
+    "name": "ZT Modular",
+    "country": "Китай",
+    "location": "Вэйфан, Шаньдун",
+    "types": [
+      "вахтовые городки",
+      "коммерческие здания"
+    ],
+    "website": "https://ztmodular.com/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 187 6366 5666",
+        "source": "https://ztmodular.com/"
+      },
+      {
+        "kind": "E-mail",
+        "value": "sales@ztmodular.com",
+        "source": "https://ztmodular.com/"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет собственную фабрику и производство модульных лагерей, офисов и проектных объектов.",
+      "На открытой странице не найдено упоминания представительства в РФ; требуется дополнительная проверка."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": []
+  },
+  {
+    "id": "cdph",
+    "name": "Chengdong Modular House / CDPH",
+    "country": "Китай",
+    "location": "Китай; город производства требует подтверждения",
+    "types": [
+      "жилые модули",
+      "вахтовые городки",
+      "коммерческие здания"
+    ],
+    "website": "https://cdph.net/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 18001125785",
+        "source": "https://cdph.net/"
+      },
+      {
+        "kind": "E-mail",
+        "value": "chengdong@cdph.com.cn",
+        "source": "https://cdph.net/"
+      }
+    ],
+    "claims": [
+      "Сайт указывает охват более 100 стран и собственную стандартную фабрику.",
+      "Юридический статус и представитель в РФ требуют отдельной проверки."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": []
+  },
+  {
+    "id": "xiangju",
+    "name": "XiangJu Container House",
+    "country": "Китай",
+    "location": "Урумчи, Синьцзян",
+    "types": [
+      "блок-контейнеры",
+      "вахтовые городки"
+    ],
+    "website": "https://www.xjxjjc.com/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 18199839588",
+        "source": "https://www.xjxjjc.com/"
+      },
+      {
+        "kind": "E-mail",
+        "value": "xinjiangxiangju@gmail.com",
+        "source": "https://www.xjxjjc.com/"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет производство, проектирование, монтаж и экспорт сборных домов.",
+      "Сайт отдельно упоминает работу с клиентами из Центральной Азии и России; наличие представительства в РФ не подтверждено."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": []
+  },
+  {
+    "id": "xinheng",
+    "name": "Xinheng Integrated Housing Technology",
+    "country": "Китай",
+    "location": "Сучжоу, Цзянсу",
+    "types": [
+      "жилые модули",
+      "блок-контейнеры"
+    ],
+    "website": "https://szxinheng.cn/en/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 152 6823 6667",
+        "source": "https://www.szxinheng.cn/",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "E-mail",
+        "value": "mx@szxinheng.cn",
+        "source": "https://www.szxinheng.cn/",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "WhatsApp",
+        "value": "+86 152 6823 6667",
+        "source": "https://www.szxinheng.cn/",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет производство модульных контейнерных домов и экспорт более чем в 30 стран.",
+      "Заявлены 6 500+ м² производственной базы; требуется проверка первичными документами."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://www.szxinheng.cn/"
+      }
+    ]
+  },
+  {
+    "id": "efh",
+    "name": "EFH House",
+    "country": "Китай",
+    "location": "Бэнбу, Аньхой",
+    "types": [
+      "жилые модули",
+      "блок-контейнеры",
+      "коммерческие здания"
+    ],
+    "website": "https://efhhouse.com/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 182 5526 8111",
+        "source": "https://efhhouse.com/"
+      },
+      {
+        "kind": "E-mail",
+        "value": "efhhouseofficial@gmail.com",
+        "source": "https://efhhouse.com/"
+      },
+      {
+        "kind": "E-mail",
+        "value": "sales@efhhouse.com",
+        "source": "https://efhhouse.com/"
+      }
+    ],
+    "claims": [
+      "Сайт указывает производство в Бэнбу и варианты folding, expandable, flat-pack и creative integrated houses.",
+      "Сайт публикует документы для ознакомления; актуальность и область действия нужно проверить у выдающих организаций."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": []
+  },
+  {
+    "id": "factorybuilt",
+    "name": "FACTORYBUILT (HEBEI)",
+    "country": "Китай",
+    "location": "Цанчжоу, Хэбэй",
+    "types": [
+      "жилые модули",
+      "вахтовые городки",
+      "коммерческие здания"
+    ],
+    "website": "https://factorybuilt.cn/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 13373530888",
+        "source": "https://factorybuilt.cn/"
+      },
+      {
+        "kind": "E-mail",
+        "value": "belinda@factbuilt.com",
+        "source": "https://factorybuilt.cn/"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет собственные цеха стали, сэндвич-панелей и отделки.",
+      "Сайт заявляет поставки в 50+ стран; документы и российское представительство требуют проверки."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": []
+  },
+  {
+    "id": "hongrun",
+    "name": "Hongrun",
+    "country": "Китай",
+    "location": "Яньтай, Шаньдун; точный завод требует подтверждения",
+    "types": [
+      "жилые модули",
+      "блок-контейнеры"
+    ],
+    "website": "https://www.hongrunhouse.com/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 132 5638 2565",
+        "source": "https://www.hongrunhouse.com/"
+      },
+      {
+        "kind": "E-mail",
+        "value": "Lisa@hongrunhouse.com",
+        "source": "https://www.hongrunhouse.com/"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет 50 000 м² площади, 4 производственные базы и 35+ направлений экспорта.",
+      "Заявленные мощности требуют подтверждения документами и видеопроверкой."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": []
+  },
+  {
+    "id": "huiming",
+    "name": "Huiming",
+    "country": "Китай",
+    "location": "Вэйфан, Шаньдун",
+    "types": [
+      "жилые модули",
+      "блок-контейнеры"
+    ],
+    "website": "https://www.huimingprefab.com/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 15153619965",
+        "source": "https://www.huimingprefab.com/contact/",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт заявляет более 20 лет отраслевого опыта и производство/экспорт сборных домов и стальных конструкций.",
+      "Компания прямо указывает сочетание производства и торговли; это нужно учитывать при due diligence."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://www.huimingprefab.com/contact/"
+      }
+    ]
+  },
+  {
+    "id": "mingshuang",
+    "name": "Suzhou Mingshuang",
+    "country": "Китай",
+    "location": "Сучжоу, Цзянсу",
+    "types": [
+      "жилые модули",
+      "блок-контейнеры"
+    ],
+    "website": "https://www.mingshuanghouse.com/",
+    "contacts": [
+      {
+        "kind": "Телефон",
+        "value": "+86 18351780618",
+        "source": "https://www.mingshuanghouse.com/contact-us",
+        "checkedOn": "2026-12-01"
+      },
+      {
+        "kind": "WhatsApp",
+        "value": "+86 13735600365",
+        "source": "https://www.mingshuanghouse.com/contact-us",
+        "checkedOn": "2026-12-01"
+      }
+    ],
+    "claims": [
+      "Сайт указывает производственную площадку более 10 000 м² и более 100 сотрудников.",
+      "Заявлены 15+ лет в отрасли; требуется независимая проверка."
+    ],
+    "checks": {
+      "legalEntity": null,
+      "factory": null,
+      "documents": null,
+      "response": null
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "note": "Указанные каналы связи сверены с опубликованным источником.",
+        "source": "https://www.mingshuanghouse.com/contact-us"
+      }
+    ]
+  }
+]
